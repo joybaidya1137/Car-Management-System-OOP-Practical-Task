@@ -36,3 +36,13 @@ class Customer extends Person {
     }
   }
 }
+
+
+const customer1 = new Customer("Joy", 201);
+
+customer1.rentCar(car1);
+customer1.rentCar(car2);
+customer1.returnCar(car1);
+
+console.log("\n Customer Info ");
+customer1.displayInfo();

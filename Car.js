@@ -46,37 +46,12 @@ class Car {
 
 
 
-
-
-const owner1 = new Owner("Mr. Rahim", 101);
-
-
 const car1 = new Car("Toyota", "Corolla", 2020, "REG123");
 const car2 = new Car("Honda", "Civic", 2021, "REG456");
 const car3 = new Car("Tesla", "Model 3", 2023, "REG789");
 
 
-owner1.addCar(car1);
-owner1.addCar(car2);
-owner1.addCar(car3);
-
-
-const customer1 = new Customer("Joy", 201);
-
-
-customer1.rentCar(car1);
-customer1.rentCar(car2);
-customer1.returnCar(car1);
-
-
 car3.status = "under maintenance";
-
-
-console.log("\n Owner Info ");
-owner1.displayInfo();
-
-console.log("\n Customer Info ");
-customer1.displayInfo();
 
 console.log("\n All Cars ");
 car1.displayInfo();

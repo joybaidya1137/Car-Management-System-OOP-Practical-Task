@@ -18,3 +18,12 @@ class Owner extends Person {
 
   }
  }
+
+
+const owner1 = new Owner("Mr. Rahim", 101);
+owner1.addCar(car1);
+owner1.addCar(car2);
+owner1.addCar(car3);
+
+console.log("\n Owner Info ");
+owner1.displayInfo();
